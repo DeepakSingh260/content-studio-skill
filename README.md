@@ -8,20 +8,27 @@ A Claude Code plugin that turns what people are already saying on video into con
 
 You tell Claude what you want and why. Claude writes a brief, searches YouTube for the most-viewed videos on the topic, adds the Instagram or TikTok links you give it, reads the transcripts with parallel agents, picks and checks the moments, and renders the videos. **Nothing is posted for you.** You review everything and post it yourself.
 
+![Six frames from a story video made by Content Studio: open card, a credited speaker with captions, a bridge question, the next speaker, the "we agree" card and the sources card](docs/images/story-frames.png)
+
+*Frames from a real 27-second story render. The two speakers are demo voices made with text-to-speech for this README, so no one else's footage is shown here. With real sources, each speaker's video sits in the middle band.*
+
 ## How a run goes
 
+```mermaid
+flowchart LR
+    A["<b>Brief</b><br/>goal, context,<br/>audience, speed"] --> B["<b>Discover</b><br/>YouTube by views<br/>+ reel links you add"]
+    B --> C["<b>Transcripts</b><br/>captions, or<br/>whisper"]
+    C --> D["<b>Pick</b><br/>scout agents in<br/>parallel, cheap model"]
+    D --> E["<b>Verify</b><br/>main model checks<br/>every quote"]
+    E --> F["<b>Render</b><br/>smooth cuts,<br/>captions, credits"]
+    F --> G["<b>Package</b><br/>Instagram and<br/>LinkedIn packs"]
 ```
-you: "Make two reels about how teams lose knowledge when senior techs retire.
-      Educational, for apprentices on Instagram. Fast mode."
 
-1. Brief       goal, context, audience, platforms, speed  →  brief.json with 5-10 search phrases
-2. Discover    YouTube, most viewed in the time window     →  trending.tsv   (+ Instagram/TikTok links you add)
-3. Transcripts YouTube captions, or whisper for the rest   →  transcripts/
-4. Pick        scout agents in parallel on a cheap model   →  candidate moments with exact quotes
-5. Verify      the main model checks every quote and name  →  clip spec; `times` finds the exact cut points
-6. Render      smooth cuts in real pauses, crossfades      →  final/story-*.mp4, final/NN-*.mp4
-7. Package     covers, captions, limits, posting plan      →  instagram/, linkedin/
-```
+You start with one sentence, for example *"Make two reels about how teams lose knowledge when senior techs retire. Educational, for apprentices on Instagram. Fast mode."* Claude asks what's missing, writes `brief.json` with 5-10 search phrases, and runs the scripts below. You can also run every step yourself:
+
+![Terminal session: discover lists the most-viewed videos for the brief's queries, transcripts runs whisper, times finds the cut points, story renders the video](docs/images/terminal-run.png)
+
+*A real run. Discovery returns some off-topic videos too (car repair, data centres). Claude, or you, shortlists from that list before anything is transcribed.*
 
 ## Install
 
@@ -39,6 +46,8 @@ Or inside Claude Code: `/plugin marketplace add DeepakSingh260/content-studio-sk
 **As plain skills.** Clone https://github.com/DeepakSingh260/content-studio-skill and copy `plugins/content-studio/skills/content-studio` and `plugins/content-studio/skills/youtube-clipper` into `~/.claude/skills/` (or a project's `.claude/skills/`). Everything works the same except the bundled agent definitions; Claude then uses general-purpose agents with the same instructions.
 
 Then, in Claude Code, ask for what you want ("make a story reel about…", "find trending videos about … and clip them"). On the first run Claude runs `clips.py doctor`, which lists anything missing and how to install it.
+
+![clips.py doctor output: every required tool marked ok, plus fonts, the render engine, whisper and the config in use](docs/images/doctor.png)
 
 ## Requirements
 
