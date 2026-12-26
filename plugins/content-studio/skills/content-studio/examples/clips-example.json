@@ -1,0 +1,145 @@
+{
+ "batch": "Example: trades knowledge transfer",
+ "fixes": {
+  "fCD0DPYvupM": [
+   [
+    "6570",
+    "65, 70"
+   ],
+   [
+    "he he's got",
+    "he's got"
+   ],
+   [
+    "he's he's only",
+    "he's only"
+   ]
+  ],
+  "xcZKcsDHce8": [
+   [
+    "fix in this car",
+    "fixing this car"
+   ],
+   [
+    "through through",
+    "through"
+   ]
+  ],
+  "5Enn4AwGzNs": [
+   [
+    "third year penis",
+    "third year apprentice"
+   ]
+  ]
+ },
+ "clips": [
+  {
+   "n": "R1",
+   "id": "fCD0DPYvupM",
+   "name": "every-shop-has-a-bob",
+   "start_phrase": "I've come to calling this one person",
+   "end_phrase": "figuring out what's next.",
+   "near": 365,
+   "credit": "IMD Industry Insights (Eric Okimoto)",
+   "headline": "Every shop has a Bob",
+   "start": 365.67,
+   "end": 396.1
+  },
+  {
+   "n": "R2",
+   "id": "5Enn4AwGzNs",
+   "name": "bring-the-seniors-back",
+   "start_phrase": "i've heard you know some companies",
+   "end_phrase": "to transfer down the knowledge",
+   "near": 1535,
+   "credit": "Bridging the Gap (Shannon Tymosko, electrical apprentice)",
+   "headline": "They had to bring the seniors back",
+   "start": 1535.19,
+   "end": 1552.66
+  },
+  {
+   "n": "R3",
+   "id": "5Enn4AwGzNs",
+   "name": "who-fixes-knob-and-tube",
+   "start_phrase": "but i know that exists",
+   "end_phrase": "who's going to fix that problem",
+   "near": 1580,
+   "credit": "Bridging the Gap (Shannon Tymosko, electrical apprentice)",
+   "headline": "Who fixes it when they're gone?",
+   "start": 1578.71,
+   "end": 1594.5
+  },
+  {
+   "n": "R4",
+   "id": "tG70mwhMEVE",
+   "name": "film-your-best-tech",
+   "start_phrase": "if you've got somebody who's really good at their work",
+   "end_phrase": "use them across the crew, right?",
+   "near": 1785,
+   "credit": "BuildOps webinar (Manja Horner, Boost)",
+   "headline": "Film your best tech",
+   "start": 1787.75,
+   "end": 1819.86
+  },
+  {
+   "n": "R5",
+   "id": "tG70mwhMEVE",
+   "name": "it-needs-to-sit-somewhere",
+   "start_phrase": "it needs to sit somewhere.",
+   "end_phrase": "where they need it when they need it.",
+   "near": 2200,
+   "credit": "BuildOps webinar (Manja Horner, Boost)",
+   "headline": "Keep it where people can find it",
+   "start": 2224.51,
+   "end": 2231.62
+  },
+  {
+   "n": "R6",
+   "id": "xcZKcsDHce8",
+   "name": "walking-through-it",
+   "start_phrase": "from like the technician side that's submitting",
+   "end_phrase": "we can usually educate at that point",
+   "near": 725,
+   "credit": "Motor Age, The Trainer (Keith Perkins)",
+   "headline": "The expert walks you through it",
+   "start": 721.95,
+   "end": 757.98
+  },
+  {
+   "n": "R7",
+   "id": "xcZKcsDHce8",
+   "name": "learn-by-doing",
+   "start_phrase": "I'm like many technicians I learn by doing",
+   "end_phrase": "learn as I go",
+   "near": 705,
+   "credit": "Motor Age, The Trainer (Brandon Steckler)",
+   "headline": "Techs learn by doing",
+   "start": 704.07,
+   "end": 716.22
+  },
+  {
+   "n": "R8",
+   "id": "xcZKcsDHce8",
+   "name": "right-the-first-time",
+   "start_phrase": "from a technician's perspective of course",
+   "end_phrase": "you're not turning away money",
+   "near": 690,
+   "credit": "Motor Age, The Trainer (Brandon Steckler)",
+   "headline": "Fixed right the first time",
+   "start": 683.43,
+   "end": 700.3
+  },
+  {
+   "n": "R9",
+   "id": "xcZKcsDHce8",
+   "name": "holding-my-hand",
+   "start_phrase": "being able to do stuff like this with somebody",
+   "end_phrase": "I really appreciate that",
+   "near": 812,
+   "credit": "Motor Age, The Trainer (Brandon Steckler)",
+   "headline": "Somebody holding my hand",
+   "start": 810.47,
+   "end": 815.7
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "content-studio",
+  "description": "Content Studio: an open-source Claude Code plugin that turns what people are saying on video into credited clips, story reels and social post packs.",
+  "owner": {
+    "name": "Content Studio contributors"
+  },
+  "plugins": [
+    {
+      "name": "content-studio",
+      "source": "./plugins/content-studio",
+      "description": "Brief \u2192 trending videos \u2192 credited clips and story reels \u2192 Instagram and LinkedIn packs."
+    }
+  ]
+}

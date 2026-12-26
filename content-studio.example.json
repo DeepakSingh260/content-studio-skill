@@ -1,0 +1,19 @@
+{
+  "work_root": "~/Documents/Content Studio",
+  "jobs": 4,
+  "agents": {
+    "max_parallel": 3,
+    "scout_model": "haiku",
+    "writer_model": "sonnet",
+    "checker_model": "haiku"
+  },
+  "discover": {
+    "window": "month",
+    "per_query": 15,
+    "min_seconds": 90,
+    "platforms": [
+      "youtube"
+    ]
+  },
+  "cookies_from_browser": ""
+}

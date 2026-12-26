@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# your own settings and media never belong in the repo
+content-studio.json
+*.mp4
+*.wav
+*.part.mp4

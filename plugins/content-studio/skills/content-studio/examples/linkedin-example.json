@@ -1,0 +1,41 @@
+{
+ "title": "Trades explained: LinkedIn (example)",
+ "audience": "Maintenance managers and supervisors at small and mid-size plants.",
+ "author": "Your company page",
+ "clips_dir": "~/Documents/Content Studio/batch/final",
+ "out": "~/Documents/Content Studio/batch/linkedin",
+ "brand_line": "TRADES EXPLAINED",
+ "spec": "clips-example.json",
+ "source_dir": "~/Documents/Content Studio/batch/source",
+ "posts": [
+  {
+   "n": "01",
+   "date": "Tue 2 Mar",
+   "clip": "story-remote-expert.mp4",
+   "cover_at": 44,
+   "cover_text": "Fixed right the first time",
+   "angle": "Experience can guide hands from anywhere; then write the fix into the job.",
+   "post": "\"You don't have to turn away a customer and you're not turning away money.\"\n\nThat's Brandon Steckler of Motor Age, on what happens when an experienced tech can walk a shop through a job it has never done.\n\nThe idea travels well beyond cars. Most teams have one or two people who have seen every failure. They can't be on every site.\n\n→ make it normal to call them early, not after two wrong guesses\n→ write what they said into the job record, so next time nobody needs the call\n\nWho is the person your team calls when the manual runs out?",
+   "credit": "🎥 Clip: Motor Age, The Trainer #142 (Brandon Steckler with Keith Perkins). Shared for commentary; all rights belong to the creator.",
+   "first_comment": "Full episode: https://youtu.be/xcZKcsDHce8",
+   "hashtags": [
+    "#maintenance",
+    "#skilledtrades",
+    "#mentorship"
+   ],
+   "check": "The episode is sponsored by a tool vendor; the clip doesn't name the tool."
+  },
+  {
+   "n": "02",
+   "date": "Wed 3 Mar",
+   "angle": "A text-only lesson that needs no footage.",
+   "post": "One line per job is enough to start.\n\nWhen a tech closes a job, ask for one sentence: what they saw, what they did.\n\nIn a year that's hundreds of answers to \"has this happened before?\"\n\nWhat's the one question you wish your job history could answer?"
+  },
+  {
+   "n": "03",
+   "date": "Thu 4 Mar",
+   "card_text": "A fix nobody wrote down\ngets paid for twice.",
+   "post": "The first time, you pay to figure it out. The second time, you pay again, because nobody remembers how.\n\nWrite down the symptom, the cause and the fix. Keep it with the machine.\n\nWhat's a fix your team has paid for twice?"
+  }
+ ]
+}

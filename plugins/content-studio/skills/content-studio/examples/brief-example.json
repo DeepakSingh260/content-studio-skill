@@ -1,0 +1,31 @@
+{
+ "goal": [
+  "story",
+  "pack"
+ ],
+ "context": "Experienced technicians are retiring and what they know leaves with them. We believe the fix is to capture it in the work itself, job by job. Viewers should leave with one thing to do this week.",
+ "audience": "Maintenance techs, millwrights and apprentices, about 18-30",
+ "platforms_out": [
+  "instagram"
+ ],
+ "count": 2,
+ "sources": [
+  "youtube",
+  "instagram"
+ ],
+ "queries": [
+  "skilled trades knowledge transfer",
+  "retiring workers knowledge loss",
+  "tribal knowledge maintenance",
+  "senior technician mentor apprentice",
+  "remote expert technician",
+  "maintenance records save money"
+ ],
+ "window": "year",
+ "speed": "balanced",
+ "discover": {
+  "per_query": 12,
+  "min_seconds": 90
+ },
+ "notes": "Avoid competitors' channels. Prefer people on camera."
+}

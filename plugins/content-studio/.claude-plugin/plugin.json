@@ -1,0 +1,24 @@
+{
+  "name": "content-studio",
+  "version": "0.1.0",
+  "description": "Turn what people are saying on YouTube, Instagram and TikTok into credited clips, story videos and ready-to-post Instagram and LinkedIn packs. Brief-first, parallel agents on cheaper models, 9:16 renders with smooth cuts and captions.",
+  "license": "MIT",
+  "keywords": [
+    "video",
+    "clips",
+    "reels",
+    "shorts",
+    "instagram",
+    "linkedin",
+    "youtube",
+    "content",
+    "captions",
+    "ffmpeg"
+  ],
+  "author": {
+    "name": "Content Studio contributors"
+  },
+  "icon": ".claude-plugin/icon.png",
+  "homepage": "https://github.com/DeepakSingh260/content-studio-skill",
+  "repository": "https://github.com/DeepakSingh260/content-studio-skill"
+}

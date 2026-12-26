@@ -1,0 +1,29 @@
+{
+ "title": "Trades explained: story reels (example)",
+ "audience": "Maintenance techs, millwrights and apprentices, about 18-30. One thing to do per post, no selling.",
+ "clips_dir": "~/Documents/Content Studio/batch/final",
+ "out": "~/Documents/Content Studio/batch/instagram",
+ "brand_line": "TRADES EXPLAINED",
+ "posts": [
+  {
+   "n": "01",
+   "date": "Mon 1 Mar",
+   "clip": "story-know-how-leaves.mp4",
+   "cover_at": 8,
+   "cover_text": "Every shop has a Bob",
+   "lesson": "Write down the symptom, the cause and the fix while the person who knows is still here.",
+   "caption": "Every shop has a Bob. What happens to what he knows when he retires?\n\nWe heard the same thing from people across the trades. Eric Okimoto calls him Bob: every part number in his head. Shannon Tymosko, an electrical apprentice, has heard of companies that retired their seniors and had to bring them back. Manja Horner's advice: film your best tech doing the job, step by step, and keep it where people can find it.\n\nWe agree. A fix nobody wrote down gets paid for twice.\n\nOne thing to do this week: next time you fix something tricky, write down the symptom, the cause and the fix, and keep it with that machine.",
+   "credit": "🎥 Sources: IMD Industry Insights (Eric Okimoto), Bridging the Gap (Shannon Tymosko), BuildOps webinar (Manja Horner). Shared for commentary and education; all rights belong to the creators.",
+   "hashtags": [
+    "#skilledtrades",
+    "#maintenancetechnician",
+    "#millwright",
+    "#apprentice",
+    "#knowledgetransfer"
+   ],
+   "alt": "Three speakers on experienced workers retiring and their knowledge leaving with them, ending on cards that read \"We agree\" and list the sources.",
+   "music": "Sound Collection, calm acoustic, 5-10% under speech",
+   "check": "Ask each creator's permission; tag their accounts."
+  }
+ ]
+}

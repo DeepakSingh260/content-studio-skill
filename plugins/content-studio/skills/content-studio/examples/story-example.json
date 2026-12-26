@@ -1,0 +1,43 @@
+{
+ "name": "know-how-leaves",
+ "clips": "clips-example.json",
+ "brand_line": "TRADES EXPLAINED",
+ "bg": "0x0D2137",
+ "open": {
+  "text": "When experienced people leave, what they know leaves too.",
+  "sub": "Here's what people across the trades are saying.",
+  "sec": 3.4
+ },
+ "segments": [
+  {
+   "clip": "R1",
+   "label": "Every shop has a Bob"
+  },
+  {
+   "clip": "R2",
+   "label": "Some companies had to bring their seniors back"
+  },
+  {
+   "clip": "R3",
+   "label": "Who fixes it when they're gone?"
+  },
+  {
+   "bridge": "So capture it while they're still here.",
+   "sec": 2.4
+  },
+  {
+   "clip": "R4",
+   "label": "Film your best tech, step by step"
+  },
+  {
+   "clip": "R5",
+   "label": "Then keep it where people can find it"
+  }
+ ],
+ "close": {
+  "text": "We agree.",
+  "sub": "A fix nobody wrote down gets paid for twice.\nWrite down the symptom, the cause and the fix.\nKeep it with the machine, where the next tech looks.\n\nThat's the thinking behind everything we share here.",
+  "sec": 5.5
+ },
+ "sources_sec": 4.0
+}
